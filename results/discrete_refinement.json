@@ -1,0 +1,47 @@
+{
+  "model_cost_eur_month": 201.5867935192621,
+  "allocations": [
+    {
+      "partition": "P1",
+      "tier": "T1",
+      "x_ij": 1.0,
+      "codec": "LZ4",
+      "ratio": 2.7075956711460134
+    },
+    {
+      "partition": "P2",
+      "tier": "T1",
+      "x_ij": 1.0,
+      "codec": "LZ4",
+      "ratio": 2.7075956711460134
+    },
+    {
+      "partition": "P3",
+      "tier": "T1",
+      "x_ij": 1.0,
+      "codec": "ZSTD_11",
+      "ratio": 5.228676762097909
+    },
+    {
+      "partition": "P4",
+      "tier": "T1",
+      "x_ij": 0.6661501024523776,
+      "codec": "ZSTD_19",
+      "ratio": 5.564799768192748
+    },
+    {
+      "partition": "P4",
+      "tier": "T2",
+      "x_ij": 0.3338498975476224,
+      "codec": "NONE",
+      "ratio": 1.0
+    },
+    {
+      "partition": "P5",
+      "tier": "T3",
+      "x_ij": 1.0,
+      "codec": "LZ4",
+      "ratio": 2.7075956711460134
+    }
+  ]
+}
